@@ -18,9 +18,9 @@ public class App {
         cuentaBancaria1.retirar(300000);
         cuentaBancaria1.depositar(600000);
 
-        cuentaBancaria1.getSaldo();
-        cuentaBancaria2.getSaldo();
-        cuentaBancaria3.getSaldo();
+        System.out.println("Saldo Javier: $" + cuentaBancaria1.getSaldo());
+        System.out.println("Saldo Gulliver: $" + cuentaBancaria2.getSaldo());
+        System.out.println("Saldo LeBron: $" + cuentaBancaria3.getSaldo());
 
         CuentaBancaria.despliegaInformacionDeTodasLasCuentas();
     }
